@@ -5,7 +5,6 @@ def bubble_sort(arr):
     Return: list - array yang sudah terurut (in-place)
     """
     n = len(arr)
-    
     for i in range(n):
         swapped = False
         
@@ -20,10 +19,7 @@ def bubble_sort(arr):
         # Optimasi: jika tidak ada pertukaran, array sudah terurut
         if not swapped:
             break
-    
     return arr
-
-
 # Contoh penggunaan
 data = [64, 34, 25, 12, 22, 11, 90]
 print("Sebelum:", data)
