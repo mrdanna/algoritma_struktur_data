@@ -33,4 +33,4 @@ class CircularLinkedList:
 cll = CircularLinkedList()
 for x in (1, 2, 3, 4):
     cll.append(x)
-cll.display()   # 1 -> 2 -> 3 -> 4 -> (kembali ke head)
+cll.display()   # 1 -> 2 -> 3 -> 4 -> Head(kembali ke head)
